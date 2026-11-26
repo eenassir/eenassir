@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm El Mehdi ENASSIRI👋</h1>
-<p align="center">Software Developer | 1337 / 42 Network</p>
+<p align="center">Software & AI Engineer | 1337 / 42 Network</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/el-mehdi-enassiri-82b644375">
@@ -20,11 +20,10 @@ Frontend : React, Angular, Next.js, TypeScript, Tailwind CSS
 Backend  : Node.js, Express, Spring Boot, FastAPI
 Database : PostgreSQL, Redis, SQLite, Supabase
 DevOps   : Docker, Nginx, Kubernetes, ELK, Grafana
-AI       : LLMs, LangChain, RAG, AI Agents, n8n
+AI       : LLMs, RAG, AI Agents, n8n
 eenassir@github:~$ cat status.txt
-Profil    : Software Developer
+Profil    : Software & AI Engineer
 Education : 1337 Coding School (42 Network)
-Location  : Casablanca, Morocco
 eenassir@github:~$ ls links/
 <a href="https://linkedin.com/in/el-mehdi-enassiri-82b644375">linkedin</a>  <a href="https://el-mehdi-portfolio.vercel.app">portfolio</a>
 eenassir@github:~$ _
